@@ -1,0 +1,367 @@
+AsuraCryptoTool Brute Force Output
+=================================
+Ciphertext: svool
+
+[+] CAESAR
+[Caesar shift= 0] score= 20 | suppressed: short readable | SVOOL
+[Caesar shift= 1] score= 20 | suppressed: short readable | RUNNK
+[Caesar shift= 2] score= 20 | suppressed: short readable | QTMMJ
+[Caesar shift= 3] score= 20 | suppressed: short readable | PSLLI
+[Caesar shift= 4] score= 20 | suppressed: short readable | ORKKH
+[Caesar shift= 5] score= 20 | suppressed: short readable | NQJJG
+[Caesar shift= 6] score= 20 | suppressed: short readable | MPIIF
+[Caesar shift= 7] score= 20 | suppressed: short readable | LOHHE
+[Caesar shift= 8] score= 20 | suppressed: short readable | KNGGD
+[Caesar shift= 9] score= 20 | suppressed: short readable | JMFFC
+[Caesar shift=10] score= 20 | suppressed: short readable | ILEEB
+[Caesar shift=11] score= 20 | suppressed: short readable | HKDDA
+[Caesar shift=12] score= 20 | suppressed: short readable | GJCCZ
+[Caesar shift=13] score= 20 | suppressed: short readable | FIBBY
+[Caesar shift=14] score= 20 | suppressed: short readable | EHAAX
+[Caesar shift=15] score= 20 | suppressed: short readable | DGZZW
+[Caesar shift=16] score= 20 | suppressed: short readable | CFYYV
+[Caesar shift=17] score= 20 | suppressed: short readable | BEXXU
+[Caesar shift=18] score= 20 | suppressed: short readable | ADWWT
+[Caesar shift=19] score= 20 | suppressed: short readable | ZCVVS
+[Caesar shift=20] score= 20 | suppressed: short readable | YBUUR
+[Caesar shift=21] score= 20 | suppressed: short readable | XATTQ
+[Caesar shift=22] score= 20 | suppressed: short readable | WZSSP
+[Caesar shift=23] score= 20 | suppressed: short readable | VYRRO
+[Caesar shift=24] score= 20 | suppressed: short readable | UXQQN
+[Caesar shift=25] score= 20 | suppressed: short readable | TWPPM
+
+[+] AFFINE
+[Affine a= 1, b= 0] score= 20 | suppressed: short readable | SVOOL
+[Affine a= 1, b= 1] score= 20 | suppressed: short readable | RUNNK
+[Affine a= 1, b= 2] score= 20 | suppressed: short readable | QTMMJ
+[Affine a= 1, b= 3] score= 20 | suppressed: short readable | PSLLI
+[Affine a= 1, b= 4] score= 20 | suppressed: short readable | ORKKH
+[Affine a= 1, b= 5] score= 20 | suppressed: short readable | NQJJG
+[Affine a= 1, b= 6] score= 20 | suppressed: short readable | MPIIF
+[Affine a= 1, b= 7] score= 20 | suppressed: short readable | LOHHE
+[Affine a= 1, b= 8] score= 20 | suppressed: short readable | KNGGD
+[Affine a= 1, b= 9] score= 20 | suppressed: short readable | JMFFC
+[Affine a= 1, b=10] score= 20 | suppressed: short readable | ILEEB
+[Affine a= 1, b=11] score= 20 | suppressed: short readable | HKDDA
+[Affine a= 1, b=12] score= 20 | suppressed: short readable | GJCCZ
+[Affine a= 1, b=13] score= 20 | suppressed: short readable | FIBBY
+[Affine a= 1, b=14] score= 20 | suppressed: short readable | EHAAX
+[Affine a= 1, b=15] score= 20 | suppressed: short readable | DGZZW
+[Affine a= 1, b=16] score= 20 | suppressed: short readable | CFYYV
+[Affine a= 1, b=17] score= 20 | suppressed: short readable | BEXXU
+[Affine a= 1, b=18] score= 20 | suppressed: short readable | ADWWT
+[Affine a= 1, b=19] score= 20 | suppressed: short readable | ZCVVS
+[Affine a= 1, b=20] score= 20 | suppressed: short readable | YBUUR
+[Affine a= 1, b=21] score= 20 | suppressed: short readable | XATTQ
+[Affine a= 1, b=22] score= 20 | suppressed: short readable | WZSSP
+[Affine a= 1, b=23] score= 20 | suppressed: short readable | VYRRO
+[Affine a= 1, b=24] score= 20 | suppressed: short readable | UXQQN
+[Affine a= 1, b=25] score= 20 | suppressed: short readable | TWPPM
+[Affine a= 3, b= 0] score= 20 | suppressed: short readable | GHWWV
+[Affine a= 3, b= 1] score= 20 | suppressed: short readable | XYNNM
+[Affine a= 3, b= 2] score= 20 | suppressed: short readable | OPEED
+[Affine a= 3, b= 3] score= 20 | suppressed: short readable | FGVVU
+[Affine a= 3, b= 4] score= 20 | suppressed: short readable | WXMML
+[Affine a= 3, b= 5] score= 20 | suppressed: short readable | NODDC
+[Affine a= 3, b= 6] score= 20 | suppressed: short readable | EFUUT
+[Affine a= 3, b= 7] score= 20 | suppressed: short readable | VWLLK
+[Affine a= 3, b= 8] score= 20 | suppressed: short readable | MNCCB
+[Affine a= 3, b= 9] score= 20 | suppressed: short readable | DETTS
+[Affine a= 3, b=10] score= 20 | suppressed: short readable | UVKKJ
+[Affine a= 3, b=11] score= 20 | suppressed: short readable | LMBBA
+[Affine a= 3, b=12] score= 20 | suppressed: short readable | CDSSR
+[Affine a= 3, b=13] score= 20 | suppressed: short readable | TUJJI
+[Affine a= 3, b=14] score= 20 | suppressed: short readable | KLAAZ
+[Affine a= 3, b=15] score= 20 | suppressed: short readable | BCRRQ
+[Affine a= 3, b=16] score= 20 | suppressed: short readable | STIIH
+[Affine a= 3, b=17] score= 20 | suppressed: short readable | JKZZY
+[Affine a= 3, b=18] score= 20 | suppressed: short readable | ABQQP
+[Affine a= 3, b=19] score= 20 | suppressed: short readable | RSHHG
+[Affine a= 3, b=20] score= 20 | suppressed: short readable | IJYYX
+[Affine a= 3, b=21] score= 20 | suppressed: short readable | ZAPPO
+[Affine a= 3, b=22] score= 20 | suppressed: short readable | QRGGF
+[Affine a= 3, b=23] score= 20 | suppressed: short readable | HIXXW
+[Affine a= 3, b=24] score= 20 | suppressed: short readable | YZOON
+[Affine a= 3, b=25] score= 20 | suppressed: short readable | PQFFE
+[Affine a= 5, b= 0] score= 20 | suppressed: short readable | OZIIX
+[Affine a= 5, b= 1] score= 20 | suppressed: short readable | TENNC
+[Affine a= 5, b= 2] score= 20 | suppressed: short readable | YJSSH
+[Affine a= 5, b= 3] score= 20 | suppressed: short readable | DOXXM
+[Affine a= 5, b= 4] score= 20 | suppressed: short readable | ITCCR
+[Affine a= 5, b= 5] score= 20 | suppressed: short readable | NYHHW
+[Affine a= 5, b= 6] score= 20 | suppressed: short readable | SDMMB
+[Affine a= 5, b= 7] score= 20 | suppressed: short readable | XIRRG
+[Affine a= 5, b= 8] score= 20 | suppressed: short readable | CNWWL
+[Affine a= 5, b= 9] score= 20 | suppressed: short readable | HSBBQ
+[Affine a= 5, b=10] score= 20 | suppressed: short readable | MXGGV
+[Affine a= 5, b=11] score= 20 | suppressed: short readable | RCLLA
+[Affine a= 5, b=12] score= 20 | suppressed: short readable | WHQQF
+[Affine a= 5, b=13] score= 20 | suppressed: short readable | BMVVK
+[Affine a= 5, b=14] score= 20 | suppressed: short readable | GRAAP
+[Affine a= 5, b=15] score= 20 | suppressed: short readable | LWFFU
+[Affine a= 5, b=16] score= 20 | suppressed: short readable | QBKKZ
+[Affine a= 5, b=17] score= 20 | suppressed: short readable | VGPPE
+[Affine a= 5, b=18] score= 20 | suppressed: short readable | ALUUJ
+[Affine a= 5, b=19] score= 20 | suppressed: short readable | FQZZO
+[Affine a= 5, b=20] score= 20 | suppressed: short readable | KVEET
+[Affine a= 5, b=21] score= 20 | suppressed: short readable | PAJJY
+[Affine a= 5, b=22] score= 20 | suppressed: short readable | UFOOD
+[Affine a= 5, b=23] score= 20 | suppressed: short readable | ZKTTI
+[Affine a= 5, b=24] score= 20 | suppressed: short readable | EPYYN
+[Affine a= 5, b=25] score= 20 | suppressed: short readable | JUDDS
+[Affine a= 7, b= 0] score= 20 | suppressed: short readable | KDCCJ
+[Affine a= 7, b= 1] score= 20 | suppressed: short readable | VONNU
+[Affine a= 7, b= 2] score= 20 | suppressed: short readable | GZYYF
+[Affine a= 7, b= 3] score= 20 | suppressed: short readable | RKJJQ
+[Affine a= 7, b= 4] score= 20 | suppressed: short readable | CVUUB
+[Affine a= 7, b= 5] score= 20 | suppressed: short readable | NGFFM
+[Affine a= 7, b= 6] score= 20 | suppressed: short readable | YRQQX
+[Affine a= 7, b= 7] score= 20 | suppressed: short readable | JCBBI
+[Affine a= 7, b= 8] score= 20 | suppressed: short readable | UNMMT
+[Affine a= 7, b= 9] score= 20 | suppressed: short readable | FYXXE
+[Affine a= 7, b=10] score= 20 | suppressed: short readable | QJIIP
+[Affine a= 7, b=11] score= 20 | suppressed: short readable | BUTTA
+[Affine a= 7, b=12] score= 20 | suppressed: short readable | MFEEL
+[Affine a= 7, b=13] score= 20 | suppressed: short readable | XQPPW
+[Affine a= 7, b=14] score= 20 | suppressed: short readable | IBAAH
+[Affine a= 7, b=15] score= 20 | suppressed: short readable | TMLLS
+[Affine a= 7, b=16] score= 20 | suppressed: short readable | EXWWD
+[Affine a= 7, b=17] score= 20 | suppressed: short readable | PIHHO
+[Affine a= 7, b=18] score= 20 | suppressed: short readable | ATSSZ
+[Affine a= 7, b=19] score= 20 | suppressed: short readable | LEDDK
+[Affine a= 7, b=20] score= 20 | suppressed: short readable | WPOOV
+[Affine a= 7, b=21] score= 20 | suppressed: short readable | HAZZG
+[Affine a= 7, b=22] score= 20 | suppressed: short readable | SLKKR
+[Affine a= 7, b=23] score= 20 | suppressed: short readable | DWVVC
+[Affine a= 7, b=24] score= 20 | suppressed: short readable | OHGGN
+[Affine a= 7, b=25] score= 20 | suppressed: short readable | ZSRRY
+[Affine a= 9, b= 0] score= 20 | suppressed: short readable | CLQQH
+[Affine a= 9, b= 1] score= 20 | suppressed: short readable | ZINNE
+[Affine a= 9, b= 2] score= 20 | suppressed: short readable | WFKKB
+[Affine a= 9, b= 3] score= 20 | suppressed: short readable | TCHHY
+[Affine a= 9, b= 4] score= 20 | suppressed: short readable | QZEEV
+[Affine a= 9, b= 5] score= 20 | suppressed: short readable | NWBBS
+[Affine a= 9, b= 6] score= 20 | suppressed: short readable | KTYYP
+[Affine a= 9, b= 7] score= 20 | suppressed: short readable | HQVVM
+[Affine a= 9, b= 8] score= 20 | suppressed: short readable | ENSSJ
+[Affine a= 9, b= 9] score= 20 | suppressed: short readable | BKPPG
+[Affine a= 9, b=10] score= 20 | suppressed: short readable | YHMMD
+[Affine a= 9, b=11] score= 20 | suppressed: short readable | VEJJA
+[Affine a= 9, b=12] score= 20 | suppressed: short readable | SBGGX
+[Affine a= 9, b=13] score= 20 | suppressed: short readable | PYDDU
+[Affine a= 9, b=14] score= 20 | suppressed: short readable | MVAAR
+[Affine a= 9, b=15] score= 20 | suppressed: short readable | JSXXO
+[Affine a= 9, b=16] score= 20 | suppressed: short readable | GPUUL
+[Affine a= 9, b=17] score= 20 | suppressed: short readable | DMRRI
+[Affine a= 9, b=18] score= 20 | suppressed: short readable | AJOOF
+[Affine a= 9, b=19] score= 20 | suppressed: short readable | XGLLC
+[Affine a= 9, b=20] score= 20 | suppressed: short readable | UDIIZ
+[Affine a= 9, b=21] score= 20 | suppressed: short readable | RAFFW
+[Affine a= 9, b=22] score= 20 | suppressed: short readable | OXCCT
+[Affine a= 9, b=23] score= 20 | suppressed: short readable | LUZZQ
+[Affine a= 9, b=24] score= 20 | suppressed: short readable | IRWWN
+[Affine a= 9, b=25] score= 20 | suppressed: short readable | FOTTK
+[Affine a=11, b= 0] score= 20 | suppressed: short readable | EJGGB
+[Affine a=11, b= 1] score= 20 | suppressed: short readable | LQNNI
+[Affine a=11, b= 2] score= 20 | suppressed: short readable | SXUUP
+[Affine a=11, b= 3] score= 20 | suppressed: short readable | ZEBBW
+[Affine a=11, b= 4] score= 20 | suppressed: short readable | GLIID
+[Affine a=11, b= 5] score= 20 | suppressed: short readable | NSPPK
+[Affine a=11, b= 6] score= 20 | suppressed: short readable | UZWWR
+[Affine a=11, b= 7] score= 20 | suppressed: short readable | BGDDY
+[Affine a=11, b= 8] score= 20 | suppressed: short readable | INKKF
+[Affine a=11, b= 9] score= 20 | suppressed: short readable | PURRM
+[Affine a=11, b=10] score= 20 | suppressed: short readable | WBYYT
+[Affine a=11, b=11] score= 20 | suppressed: short readable | DIFFA
+[Affine a=11, b=12] score= 20 | suppressed: short readable | KPMMH
+[Affine a=11, b=13] score= 20 | suppressed: short readable | RWTTO
+[Affine a=11, b=14] score= 20 | suppressed: short readable | YDAAV
+[Affine a=11, b=15] score= 20 | suppressed: short readable | FKHHC
+[Affine a=11, b=16] score= 20 | suppressed: short readable | MROOJ
+[Affine a=11, b=17] score= 20 | suppressed: short readable | TYVVQ
+[Affine a=11, b=18] score= 20 | suppressed: short readable | AFCCX
+[Affine a=11, b=19] score= 20 | suppressed: short readable | HMJJE
+[Affine a=11, b=20] score= 20 | suppressed: short readable | OTQQL
+[Affine a=11, b=21] score= 20 | suppressed: short readable | VAXXS
+[Affine a=11, b=22] score= 20 | suppressed: short readable | CHEEZ
+[Affine a=11, b=23] score= 20 | suppressed: short readable | JOLLG
+[Affine a=11, b=24] score= 20 | suppressed: short readable | QVSSN
+[Affine a=11, b=25] score= 20 | suppressed: short readable | XCZZU
+[Affine a=15, b= 0] score= 20 | suppressed: short readable | WRUUZ
+[Affine a=15, b= 1] score= 20 | suppressed: short readable | PKNNS
+[Affine a=15, b= 2] score= 20 | suppressed: short readable | IDGGL
+[Affine a=15, b= 3] score= 20 | suppressed: short readable | BWZZE
+[Affine a=15, b= 4] score= 20 | suppressed: short readable | UPSSX
+[Affine a=15, b= 5] score= 20 | suppressed: short readable | NILLQ
+[Affine a=15, b= 6] score= 20 | suppressed: short readable | GBEEJ
+[Affine a=15, b= 7] score= 20 | suppressed: short readable | ZUXXC
+[Affine a=15, b= 8] score= 20 | suppressed: short readable | SNQQV
+[Affine a=15, b= 9] score= 20 | suppressed: short readable | LGJJO
+[Affine a=15, b=10] score= 20 | suppressed: short readable | EZCCH
+[Affine a=15, b=11] score= 20 | suppressed: short readable | XSVVA
+[Affine a=15, b=12] score= 20 | suppressed: short readable | QLOOT
+[Affine a=15, b=13] score= 20 | suppressed: short readable | JEHHM
+[Affine a=15, b=14] score= 20 | suppressed: short readable | CXAAF
+[Affine a=15, b=15] score= 20 | suppressed: short readable | VQTTY
+[Affine a=15, b=16] score= 20 | suppressed: short readable | OJMMR
+[Affine a=15, b=17] score= 20 | suppressed: short readable | HCFFK
+[Affine a=15, b=18] score= 20 | suppressed: short readable | AVYYD
+[Affine a=15, b=19] score= 20 | suppressed: short readable | TORRW
+[Affine a=15, b=20] score= 20 | suppressed: short readable | MHKKP
+[Affine a=15, b=21] score= 20 | suppressed: short readable | FADDI
+[Affine a=15, b=22] score= 20 | suppressed: short readable | YTWWB
+[Affine a=15, b=23] score= 20 | suppressed: short readable | RMPPU
+[Affine a=15, b=24] score= 20 | suppressed: short readable | KFIIN
+[Affine a=15, b=25] score= 20 | suppressed: short readable | DYBBG
+[Affine a=17, b= 0] score= 20 | suppressed: short readable | YPKKT
+[Affine a=17, b= 1] score= 20 | suppressed: short readable | BSNNW
+[Affine a=17, b= 2] score= 20 | suppressed: short readable | EVQQZ
+[Affine a=17, b= 3] score= 20 | suppressed: short readable | HYTTC
+[Affine a=17, b= 4] score= 20 | suppressed: short readable | KBWWF
+[Affine a=17, b= 5] score= 20 | suppressed: short readable | NEZZI
+[Affine a=17, b= 6] score= 20 | suppressed: short readable | QHCCL
+[Affine a=17, b= 7] score= 20 | suppressed: short readable | TKFFO
+[Affine a=17, b= 8] score= 20 | suppressed: short readable | WNIIR
+[Affine a=17, b= 9] score= 20 | suppressed: short readable | ZQLLU
+[Affine a=17, b=10] score= 20 | suppressed: short readable | CTOOX
+[Affine a=17, b=11] score= 20 | suppressed: short readable | FWRRA
+[Affine a=17, b=12] score= 20 | suppressed: short readable | IZUUD
+[Affine a=17, b=13] score= 20 | suppressed: short readable | LCXXG
+[Affine a=17, b=14] score= 20 | suppressed: short readable | OFAAJ
+[Affine a=17, b=15] score= 20 | suppressed: short readable | RIDDM
+[Affine a=17, b=16] score= 20 | suppressed: short readable | ULGGP
+[Affine a=17, b=17] score= 20 | suppressed: short readable | XOJJS
+[Affine a=17, b=18] score= 20 | suppressed: short readable | ARMMV
+[Affine a=17, b=19] score= 40 | suppressed: short-text false English hit | DUPPY
+[Affine a=17, b=20] score= 20 | suppressed: short readable | GXSSB
+[Affine a=17, b=21] score= 20 | suppressed: short readable | JAVVE
+[Affine a=17, b=22] score= 20 | suppressed: short readable | MDYYH
+[Affine a=17, b=23] score= 20 | suppressed: short readable | PGBBK
+[Affine a=17, b=24] score= 20 | suppressed: short readable | SJEEN
+[Affine a=17, b=25] score= 20 | suppressed: short readable | VMHHQ
+[Affine a=19, b= 0] score= 20 | suppressed: short readable | QXYYR
+[Affine a=19, b= 1] score= 20 | suppressed: short readable | FMNNG
+[Affine a=19, b= 2] score= 20 | suppressed: short readable | UBCCV
+[Affine a=19, b= 3] score= 20 | suppressed: short readable | JQRRK
+[Affine a=19, b= 4] score= 20 | suppressed: short readable | YFGGZ
+[Affine a=19, b= 5] score= 20 | suppressed: short readable | NUVVO
+[Affine a=19, b= 6] score= 20 | suppressed: short readable | CJKKD
+[Affine a=19, b= 7] score= 20 | suppressed: short readable | RYZZS
+[Affine a=19, b= 8] score= 20 | suppressed: short readable | GNOOH
+[Affine a=19, b= 9] score= 20 | suppressed: short readable | VCDDW
+[Affine a=19, b=10] score= 20 | suppressed: short readable | KRSSL
+[Affine a=19, b=11] score= 20 | suppressed: short readable | ZGHHA
+[Affine a=19, b=12] score= 20 | suppressed: short readable | OVWWP
+[Affine a=19, b=13] score= 20 | suppressed: short readable | DKLLE
+[Affine a=19, b=14] score= 20 | suppressed: short readable | SZAAT
+[Affine a=19, b=15] score= 20 | suppressed: short readable | HOPPI
+[Affine a=19, b=16] score= 20 | suppressed: short readable | WDEEX
+[Affine a=19, b=17] score= 20 | suppressed: short readable | LSTTM
+[Affine a=19, b=18] score= 20 | suppressed: short readable | AHIIB
+[Affine a=19, b=19] score= 20 | suppressed: short readable | PWXXQ
+[Affine a=19, b=20] score= 20 | suppressed: short readable | ELMMF
+[Affine a=19, b=21] score= 20 | suppressed: short readable | TABBU
+[Affine a=19, b=22] score= 20 | suppressed: short readable | IPQQJ
+[Affine a=19, b=23] score= 20 | suppressed: short readable | XEFFY
+[Affine a=19, b=24] score= 20 | suppressed: short readable | MTUUN
+[Affine a=19, b=25] score= 20 | suppressed: short readable | BIJJC
+[Affine a=21, b= 0] score= 20 | suppressed: short readable | MBSSD
+[Affine a=21, b= 1] score= 20 | suppressed: short readable | HWNNY
+[Affine a=21, b= 2] score= 20 | suppressed: short readable | CRIIT
+[Affine a=21, b= 3] score= 20 | suppressed: short readable | XMDDO
+[Affine a=21, b= 4] score= 20 | suppressed: short readable | SHYYJ
+[Affine a=21, b= 5] score= 20 | suppressed: short readable | NCTTE
+[Affine a=21, b= 6] score= 20 | suppressed: short readable | IXOOZ
+[Affine a=21, b= 7] score= 20 | suppressed: short readable | DSJJU
+[Affine a=21, b= 8] score= 20 | suppressed: short readable | YNEEP
+[Affine a=21, b= 9] score= 20 | suppressed: short readable | TIZZK
+[Affine a=21, b=10] score= 20 | suppressed: short readable | ODUUF
+[Affine a=21, b=11] score= 20 | suppressed: short readable | JYPPA
+[Affine a=21, b=12] score= 20 | suppressed: short readable | ETKKV
+[Affine a=21, b=13] score= 20 | suppressed: short readable | ZOFFQ
+[Affine a=21, b=14] score= 20 | suppressed: short readable | UJAAL
+[Affine a=21, b=15] score= 20 | suppressed: short readable | PEVVG
+[Affine a=21, b=16] score= 20 | suppressed: short readable | KZQQB
+[Affine a=21, b=17] score= 20 | suppressed: short readable | FULLW
+[Affine a=21, b=18] score= 20 | suppressed: short readable | APGGR
+[Affine a=21, b=19] score= 20 | suppressed: short readable | VKBBM
+[Affine a=21, b=20] score= 20 | suppressed: short readable | QFWWH
+[Affine a=21, b=21] score= 20 | suppressed: short readable | LARRC
+[Affine a=21, b=22] score= 20 | suppressed: short readable | GVMMX
+[Affine a=21, b=23] score= 20 | suppressed: short readable | BQHHS
+[Affine a=21, b=24] score= 20 | suppressed: short readable | WLCCN
+[Affine a=21, b=25] score= 20 | suppressed: short readable | RGXXI
+[Affine a=23, b= 0] score= 20 | suppressed: short readable | UTEEF
+[Affine a=23, b= 1] score= 20 | suppressed: short readable | DCNNO
+[Affine a=23, b= 2] score= 20 | suppressed: short readable | MLWWX
+[Affine a=23, b= 3] score= 20 | suppressed: short readable | VUFFG
+[Affine a=23, b= 4] score= 20 | suppressed: short readable | EDOOP
+[Affine a=23, b= 5] score= 20 | suppressed: short readable | NMXXY
+[Affine a=23, b= 6] score= 20 | suppressed: short readable | WVGGH
+[Affine a=23, b= 7] score= 20 | suppressed: short readable | FEPPQ
+[Affine a=23, b= 8] score= 20 | suppressed: short readable | ONYYZ
+[Affine a=23, b= 9] score= 20 | suppressed: short readable | XWHHI
+[Affine a=23, b=10] score= 20 | suppressed: short readable | GFQQR
+[Affine a=23, b=11] score= 20 | suppressed: short readable | POZZA
+[Affine a=23, b=12] score= 20 | suppressed: short readable | YXIIJ
+[Affine a=23, b=13] score= 20 | suppressed: short readable | HGRRS
+[Affine a=23, b=14] score= 20 | suppressed: short readable | QPAAB
+[Affine a=23, b=15] score= 20 | suppressed: short readable | ZYJJK
+[Affine a=23, b=16] score= 20 | suppressed: short readable | IHSST
+[Affine a=23, b=17] score= 20 | suppressed: short readable | RQBBC
+[Affine a=23, b=18] score= 20 | suppressed: short readable | AZKKL
+[Affine a=23, b=19] score= 20 | suppressed: short readable | JITTU
+[Affine a=23, b=20] score= 20 | suppressed: short readable | SRCCD
+[Affine a=23, b=21] score= 20 | suppressed: short readable | BALLM
+[Affine a=23, b=22] score= 20 | suppressed: short readable | KJUUV
+[Affine a=23, b=23] score= 20 | suppressed: short readable | TSDDE
+[Affine a=23, b=24] score= 20 | suppressed: short readable | CBMMN
+[Affine a=23, b=25] score= 20 | suppressed: short readable | LKVVW
+[Affine a=25, b= 0] score= 20 | suppressed: short readable | IFMMP
+[Affine a=25, b= 1] score= 20 | suppressed: short readable | JGNNQ
+[Affine a=25, b= 2] score= 20 | suppressed: short readable | KHOOR
+[Affine a=25, b= 3] score= 20 | suppressed: short readable | LIPPS
+[Affine a=25, b= 4] score= 20 | suppressed: short readable | MJQQT
+[Affine a=25, b= 5] score= 20 | suppressed: short readable | NKRRU
+[Affine a=25, b= 6] score= 20 | suppressed: short readable | OLSSV
+[Affine a=25, b= 7] score= 20 | suppressed: short readable | PMTTW
+[Affine a=25, b= 8] score= 20 | suppressed: short readable | QNUUX
+[Affine a=25, b= 9] score= 20 | suppressed: short readable | ROVVY
+[Affine a=25, b=10] score= 20 | suppressed: short readable | SPWWZ
+[Affine a=25, b=11] score= 20 | suppressed: short readable | TQXXA
+[Affine a=25, b=12] score= 20 | suppressed: short readable | URYYB
+[Affine a=25, b=13] score= 20 | suppressed: short readable | VSZZC
+[Affine a=25, b=14] score= 20 | suppressed: short readable | WTAAD
+[Affine a=25, b=15] score= 20 | suppressed: short readable | XUBBE
+[Affine a=25, b=16] score= 20 | suppressed: short readable | YVCCF
+[Affine a=25, b=17] score= 20 | suppressed: short readable | ZWDDG
+[Affine a=25, b=18] score= 20 | suppressed: short readable | AXEEH
+[Affine a=25, b=19] score= 20 | suppressed: short readable | BYFFI
+[Affine a=25, b=20] score= 20 | suppressed: short readable | CZGGJ
+[Affine a=25, b=21] score= 20 | suppressed: short readable | DAHHK
+[Affine a=25, b=22] score= 20 | suppressed: short readable | EBIIL
+[Affine a=25, b=23] score= 20 | suppressed: short readable | FCJJM
+[Affine a=25, b=24] score= 20 | suppressed: short readable | GDKKN
+[Affine a=25, b=25] score= 40 | suppressed: short-text false English hit | HELLO
+
+[+] ATBASH
+[Atbash] score= 90 | expected cipher: strong English word | HELLO
+
+[+] ROT47
+[ROT47] score= 70 | expected cipher: readable text | DG@@=
+
+[+] RAIL FENCE
+[RailFence rails= 2] score= 25 | short readable text | sovlo
+[RailFence rails= 3] score= 25 | short readable text | solov
+[RailFence rails= 4] score= 25 | short readable text | svolo
+[RailFence rails= 5] score= 25 | short readable text | svool
+[RailFence rails= 6] score= 25 | short readable text | svool
+[RailFence rails= 7] score= 25 | short readable text | svool
+[RailFence rails= 8] score= 25 | short readable text | svool
+[RailFence rails= 9] score= 25 | short readable text | svool
+[RailFence rails=10] score= 25 | short readable text | svool
+
+[+] ENCODING GUESSES
+[URL-decode] score= 25 | short readable text | svool
+[ROT13] score= 25 | short readable text | fibby
+
